@@ -1,0 +1,17 @@
+{
+  "url": "https://thor.robots.ox.ac.uk/pets/images.tar.gz",
+  "source_kind": "official Oxford-IIIT Pet images archive",
+  "archive_size_bytes": 791918971,
+  "archive_sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+  "opencv_version": "4.11.0",
+  "numpy_version": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing_scope": "CPU resize+descriptor; excludes JPEG decode, disk/stream I/O, source hash and outputs; distinct from team timing",
+  "wall_seconds": 59.854452333000154,
+  "samples_selected": "first TRAIN image for each of six predeclared breeds",
+  "split_sha256": {
+    "train": "b7993e5429897e817b3dd6cd0a04afc456d99742a36f6b0d80893f7133a4ac41",
+    "val": "0791a95ed7b02c01a6b568475f90438464c1f245263443126f4e4667bfa15bc1",
+    "test": "e502e02d48cfbabdf6f47eeeefc49767bc63e0b7001b5b67c7c916febfa40a7e"
+  }
+}

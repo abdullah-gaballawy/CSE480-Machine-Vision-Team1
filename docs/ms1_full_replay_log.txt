@@ -1,0 +1,15 @@
+PASS colour
+PASS lbp
+PASS glcm
+PASS hog
+PASS pooled_hog
+PASS all_handcrafted
+PASS backbone
+PASS bovw
+PASS all
+{
+  "grid": 72,
+  "metrics": 18,
+  "confusion_matrices": 18,
+  "mrmr": 3
+}

@@ -1,0 +1,339 @@
+[
+  {
+    "config_index": 0,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": null,
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.05570652173913043,
+    "correct_val": 41,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.041905083695652,
+    "cpu_p50_ms": 2.9445295,
+    "cpu_p95_ms": 3.6211113999999984,
+    "extraction_cpu_seconds": 11.194210708,
+    "fit_and_val_lookup_wall_seconds": 1.1116147579998596
+  },
+  {
+    "config_index": 1,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "mean",
+        3
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.06929347826086957,
+    "correct_val": 51,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 4.178172563858696,
+    "cpu_p50_ms": 4.0319565,
+    "cpu_p95_ms": 4.893932599999998,
+    "extraction_cpu_seconds": 15.375675035,
+    "fit_and_val_lookup_wall_seconds": 0.815160872999968
+  },
+  {
+    "config_index": 2,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "mean",
+        5
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.07065217391304347,
+    "correct_val": 52,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 4.971102220923913,
+    "cpu_p50_ms": 4.78317,
+    "cpu_p95_ms": 5.808423149999999,
+    "extraction_cpu_seconds": 18.293656173,
+    "fit_and_val_lookup_wall_seconds": 0.7070633729999827
+  },
+  {
+    "config_index": 3,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "gaussian",
+        3,
+        1.0
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.07065217391304347,
+    "correct_val": 52,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.850842981521739,
+    "cpu_p50_ms": 3.702268,
+    "cpu_p95_ms": 4.651223749999999,
+    "extraction_cpu_seconds": 14.171102172,
+    "fit_and_val_lookup_wall_seconds": 0.6371745640001336
+  },
+  {
+    "config_index": 4,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "gaussian",
+        5,
+        1.0
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.06929347826086957,
+    "correct_val": 51,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 4.303612302445652,
+    "cpu_p50_ms": 4.1505975,
+    "cpu_p95_ms": 5.1129815999999995,
+    "extraction_cpu_seconds": 15.837293273,
+    "fit_and_val_lookup_wall_seconds": 0.6074671559999842
+  },
+  {
+    "config_index": 5,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "gaussian",
+        5,
+        2.0
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.07065217391304347,
+    "correct_val": 52,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 4.27712385625,
+    "cpu_p50_ms": 4.144383,
+    "cpu_p95_ms": 5.036862549999994,
+    "extraction_cpu_seconds": 15.739815791,
+    "fit_and_val_lookup_wall_seconds": 0.5891288949999307
+  },
+  {
+    "config_index": 6,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "median",
+        3
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.07336956521739131,
+    "correct_val": 54,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 4.912049292934783,
+    "cpu_p50_ms": 4.7478825,
+    "cpu_p95_ms": 5.751388099999998,
+    "extraction_cpu_seconds": 18.076341398,
+    "fit_and_val_lookup_wall_seconds": 0.6300762840000971
+  },
+  {
+    "config_index": 7,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": [
+        "median",
+        5
+      ],
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.06793478260869565,
+    "correct_val": 50,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 7.942458449456521,
+    "cpu_p50_ms": 7.6240015,
+    "cpu_p95_ms": 9.371275549999998,
+    "extraction_cpu_seconds": 29.228247094,
+    "fit_and_val_lookup_wall_seconds": 0.6092777430001206
+  },
+  {
+    "config_index": 8,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": null,
+      "contrast": "heq",
+      "norm": null
+    },
+    "accuracy": 0.0625,
+    "correct_val": 46,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.1641166070652176,
+    "cpu_p50_ms": 3.060211,
+    "cpu_p95_ms": 3.8258251499999996,
+    "extraction_cpu_seconds": 11.643949114,
+    "fit_and_val_lookup_wall_seconds": 0.5921344570001565
+  },
+  {
+    "config_index": 9,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": null,
+      "contrast": "stretch",
+      "norm": null
+    },
+    "accuracy": 0.057065217391304345,
+    "correct_val": 42,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.099971679076087,
+    "cpu_p50_ms": 2.9893865,
+    "cpu_p95_ms": 3.8006707499999983,
+    "extraction_cpu_seconds": 11.407895779,
+    "fit_and_val_lookup_wall_seconds": 0.49384569300013936
+  },
+  {
+    "config_index": 10,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": null,
+      "contrast": null,
+      "norm": "minmax"
+    },
+    "accuracy": 0.05570652173913043,
+    "correct_val": 41,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.0559680347826084,
+    "cpu_p50_ms": 2.960138,
+    "cpu_p95_ms": 3.7075979499999985,
+    "extraction_cpu_seconds": 11.245962368,
+    "fit_and_val_lookup_wall_seconds": 0.6227278180001576
+  },
+  {
+    "config_index": 11,
+    "config": {
+      "size": 128,
+      "colour": "gray",
+      "filt": null,
+      "contrast": null,
+      "norm": "zscore"
+    },
+    "accuracy": 0.05570652173913043,
+    "correct_val": 41,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.1309328616847822,
+    "cpu_p50_ms": 3.0213785,
+    "cpu_p95_ms": 3.8194405,
+    "extraction_cpu_seconds": 11.521832931,
+    "fit_and_val_lookup_wall_seconds": 0.7353441879999991
+  },
+  {
+    "config_index": 12,
+    "config": {
+      "size": 128,
+      "colour": "hsv_v",
+      "filt": null,
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.06385869565217392,
+    "correct_val": 47,
+    "feature_count": 8100,
+    "cpu_ms_per_image": 3.0777061635869565,
+    "cpu_p50_ms": 2.9699275,
+    "cpu_p95_ms": 3.7322486499999994,
+    "extraction_cpu_seconds": 11.325958682,
+    "fit_and_val_lookup_wall_seconds": 0.84037119300001
+  },
+  {
+    "config_index": 13,
+    "config": {
+      "size": 96,
+      "colour": "gray",
+      "filt": null,
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.07472826086956522,
+    "correct_val": 55,
+    "feature_count": 4356,
+    "cpu_ms_per_image": 2.241115297826087,
+    "cpu_p50_ms": 2.176541,
+    "cpu_p95_ms": 2.6933418499999986,
+    "extraction_cpu_seconds": 8.247304296,
+    "fit_and_val_lookup_wall_seconds": 0.5141990340000575
+  },
+  {
+    "config_index": 14,
+    "config": {
+      "size": 64,
+      "colour": "gray",
+      "filt": null,
+      "contrast": null,
+      "norm": null
+    },
+    "accuracy": 0.09510869565217392,
+    "correct_val": 70,
+    "feature_count": 1764,
+    "cpu_ms_per_image": 1.6379122785326086,
+    "cpu_p50_ms": 1.602476,
+    "cpu_p95_ms": 2.0166335999999996,
+    "extraction_cpu_seconds": 6.027517185,
+    "fit_and_val_lookup_wall_seconds": 0.13511426500008383
+  },
+  {
+    "config_index": 15,
+    "config": {
+      "size": 64,
+      "colour": "hsv_v",
+      "filt": [
+        "median",
+        3
+      ],
+      "contrast": "heq",
+      "norm": null
+    },
+    "accuracy": 0.07472826086956522,
+    "correct_val": 55,
+    "feature_count": 1764,
+    "cpu_ms_per_image": 2.2440908964673913,
+    "cpu_p50_ms": 2.1868315,
+    "cpu_p95_ms": 2.7288895,
+    "extraction_cpu_seconds": 8.258254499,
+    "fit_and_val_lookup_wall_seconds": 0.10119879000012588
+  },
+  {
+    "config_index": 16,
+    "config": {
+      "size": 64,
+      "colour": "hsv_v",
+      "filt": [
+        "gaussian",
+        5,
+        2.0
+      ],
+      "contrast": "heq",
+      "norm": null
+    },
+    "accuracy": 0.09918478260869565,
+    "correct_val": 73,
+    "feature_count": 1764,
+    "cpu_ms_per_image": 2.0700553486413042,
+    "cpu_p50_ms": 2.038762,
+    "cpu_p95_ms": 2.5306830999999996,
+    "extraction_cpu_seconds": 7.617803683,
+    "fit_and_val_lookup_wall_seconds": 0.09635142000001906
+  }
+]

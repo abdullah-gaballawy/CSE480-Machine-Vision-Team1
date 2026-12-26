@@ -1,0 +1,16 @@
+{
+  "package": "mrmr-selection",
+  "version": "0.2.8",
+  "function": "mrmr.mrmr_classif",
+  "relevance_measure": "ANOVA F-statistic (f)",
+  "redundancy_measure": "Mean absolute Pearson correlation (c)",
+  "combination_rule": "ratio / quotient (FCQ: F / mean(|corr|))",
+  "fit_split": "TRAIN only",
+  "n_active_features": 4751,
+  "n_constant_dropped": 0,
+  "selection_time_sec": {
+    "20": 14.251,
+    "50": 26.315,
+    "100": 50.655
+  }
+}

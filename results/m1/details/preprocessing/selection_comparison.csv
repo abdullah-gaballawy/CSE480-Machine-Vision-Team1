@@ -1,0 +1,6 @@
+candidate,index,val_accuracy,correct_val,feature_count,extraction_cpu_ms_per_image,config
+baseline,0,0.05570652173913043,41,8100,3.041905083695652,"{""colour"": ""gray"", ""contrast"": null, ""filt"": null, ""norm"": null, ""size"": 128}"
+combined_grid_winners,15,0.07472826086956522,55,1764,2.2440908964673913,"{""colour"": ""hsv_v"", ""contrast"": ""heq"", ""filt"": [""median"", 3], ""norm"": null, ""size"": 64}"
+historical_combined,16,0.09918478260869565,73,1764,2.0700553486413042,"{""colour"": ""hsv_v"", ""contrast"": ""heq"", ""filt"": [""gaussian"", 5, 2.0], ""norm"": null, ""size"": 64}"
+locked_operational_64_gray,14,0.09510869565217392,70,1764,1.6379122785326086,"{""colour"": ""gray"", ""contrast"": null, ""filt"": null, ""norm"": null, ""size"": 64}"
+selected_val_winner,16,0.09918478260869565,73,1764,2.0700553486413042,"{""colour"": ""hsv_v"", ""contrast"": ""heq"", ""filt"": [""gaussian"", 5, 2.0], ""norm"": null, ""size"": 64}"

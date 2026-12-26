@@ -1,0 +1,8 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 9,
+  "numpy": "2.3.5",
+  "threads": 4,
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "note": "Supplementary new CPU wall-clock benchmark. Different hardware and scope from historical MS1 and MS2 timing; not an end-to-end matched comparison."
+}

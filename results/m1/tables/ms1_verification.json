@@ -1,0 +1,18 @@
+{
+  "raw_sha256": "b4db3dce776fe462858bf9320c8309a85625f5b729bfe0aed58318f73c8fe2c9",
+  "splits": {
+    "train": 2944,
+    "val": 736,
+    "test": 3669
+  },
+  "all_concat_verified": true,
+  "grid_matches": 72,
+  "grid_count": 72,
+  "classifier_metrics_matches": 18,
+  "classifier_cm_matches": 18,
+  "classifier_count": 18,
+  "mrmr_matches": 3,
+  "mrmr_count": 3,
+  "timing_provenance": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "notes": "Replay of frozen settings only. No TEST-based choice or selector refit. Local prediction includes TRAIN standardization; not original cache lookup benchmark."
+}

@@ -1,0 +1,21 @@
+{
+  "archive_sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+  "archive_bytes": 791918971,
+  "split_sha256": {
+    "train": "b7993e5429897e817b3dd6cd0a04afc456d99742a36f6b0d80893f7133a4ac41",
+    "val": "0791a95ed7b02c01a6b568475f90438464c1f245263443126f4e4667bfa15bc1"
+  },
+  "counts": {
+    "TRAIN": 2944,
+    "VAL": 736,
+    "TEST_images_decoded": 0
+  },
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "opencv": "4.11.0",
+  "workers": 8,
+  "opencv_threads": 1,
+  "parallel_extraction_wall_seconds": 31.157338050999897,
+  "timing_definition": "Mean measured per-image PROCESS CPU milliseconds for resize + color + optional preprocessing + custom HOG. Excludes JPEG decode, I/O, interprocess scheduling and classifier. CPU time under parallel workloads, not GPU latency or overall parallel throughput. Separate wall clock for standardization plus VAL 1-NN."
+}

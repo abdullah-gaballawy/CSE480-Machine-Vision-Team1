@@ -1,0 +1,10 @@
+feature_set,team_synced_ms_per_image,latest_raw_run_ms_per_image,status,note
+colour,1.4197,2.5168,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+lbp,1.1675,1.2339,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+glcm,1.0964,1.1246,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+hog,1.315,1.0286,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+pooled_hog,1.2658,1.0386,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+all_handcrafted,6.2644,6.9424,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+bovw,5.2623,6.7075,recorded extraction; raw archive hardware not separately verified,"Different runs; preserve separately, do not overwrite historical lookup timings."
+backbone,11.323349429037965,11.323349429037965,original measured ViT T4 log,"Different runs; preserve separately, do not overwrite historical lookup timings."
+all,22.850049429037966,24.973249429037963,component arithmetic estimate; not end-to-end,"Different runs; preserve separately, do not overwrite historical lookup timings."

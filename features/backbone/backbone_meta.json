@@ -1,0 +1,5 @@
+{
+  "architecture": "ViT-B/16 (frozen pretrained Vision Transformer)",
+  "source": "Abdullah (ViT_Features_With_IDs.zip)",
+  "output_dim": 768
+}

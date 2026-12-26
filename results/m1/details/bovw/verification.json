@@ -1,0 +1,11 @@
+{
+  "team_selected_k": 100,
+  "individual_selected_k": 200,
+  "team_k100_val_1nn_accuracy": 0.07880434782608696,
+  "team_k100_correct": 58,
+  "val_n": 736,
+  "sample_matches": 6,
+  "verified_values": 600,
+  "max_abs_error": 0.0,
+  "scope": "K=100 replay only. K=200/500 official scores are historical recorded results, not new refits. No TEST evaluated; no vocabulary re-fit."
+}

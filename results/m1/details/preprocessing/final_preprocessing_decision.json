@@ -1,0 +1,37 @@
+{
+  "strict_val_winner_index": 16,
+  "strict_val_winner_config": {
+    "size": 64,
+    "colour": "hsv_v",
+    "filt": [
+      "gaussian",
+      5,
+      2.0
+    ],
+    "contrast": "heq",
+    "norm": null
+  },
+  "strict_val_winner_accuracy": 0.09918478260869565,
+  "retained_team_pipeline_index": 14,
+  "retained_team_pipeline_config": {
+    "size": 64,
+    "colour": "gray",
+    "filt": null,
+    "contrast": null,
+    "norm": null
+  },
+  "retained_team_pipeline_accuracy": 0.09510869565217392,
+  "val_accuracy_gap_percentage_points": 0.40760869565217295,
+  "extra_correct_on_val": 3,
+  "winner_correct_locked_wrong": 34,
+  "locked_correct_winner_wrong": 31,
+  "exploratory_paired_exact_mcnemar_p": 0.8043170001933986,
+  "winner_cpu_ms_full_trainval": 2.0700553486413042,
+  "retained_cpu_ms_full_trainval": 1.6379122785326086,
+  "cpu_time_saving_fraction": 0.20875918626636525,
+  "winner_serial_wall_ms_148_train": 1.918797581081081,
+  "retained_serial_wall_ms_148_train": 1.4435954662162163,
+  "serial_wall_saving_fraction": 0.2476561986268131,
+  "decision": "Retain the locked 64\u00d764 grayscale HOG pipeline as a practical VAL accuracy/cost tradeoff, without calling it the strict VAL winner. This is a transparent post-study tradeoff; the paired p-value is descriptive/exploratory because configurations were selected on VAL, not an independent significance test. No TEST-based selection or regeneration of existing matrices.",
+  "timing_boundary": "One process, OpenCV one thread, warmup per configuration; sequential wall-clock resize + color conversion + optional preprocessing + HOG; excludes image decoding and file I/O; sample first four TRAIN rows per breed."
+}

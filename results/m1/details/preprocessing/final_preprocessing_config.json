@@ -1,0 +1,21 @@
+{
+  "retained_pipeline": {
+    "size": 64,
+    "colour": "gray",
+    "filt": null,
+    "contrast": null,
+    "norm": null
+  },
+  "strict_val_winner": {
+    "size": 64,
+    "colour": "hsv_v",
+    "filt": [
+      "gaussian",
+      5,
+      2.0
+    ],
+    "contrast": "heq",
+    "norm": null
+  },
+  "scope": "HOG and other grayscale descriptors use grayscale where appropriate; RGB/HSV colour family retains RGB/HSV inputs; frozen transformer and BoVW preserve their separate 224\u00d7224 preprocessing. No team feature files changed."
+}

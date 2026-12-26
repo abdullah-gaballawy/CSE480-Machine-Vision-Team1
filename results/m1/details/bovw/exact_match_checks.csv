@@ -1,0 +1,7 @@
+image_id,train_row_index,label,keypoint_count,dimensions,exact_match,max_abs_error
+Abyssinian_100,0,0,243,100,True,0.0
+Bengal_100,201,5,331,100,True,0.0
+Persian_100,913,23,274,100,True,0.0
+beagle_100,161,4,244,100,True,0.0
+pug_102,992,25,177,100,True,0.0
+samoyed_100,1149,29,182,100,True,0.0

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+data_pets/
+runs/
+CSE480_Youssef_MS2_run/
+CSE480_Youssef_MS2_Final_Evidence.zip
+models/classifiers/
+models/maskrcnn/
+*.tmp
+.DS_Store

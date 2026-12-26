@@ -1,0 +1,10 @@
+{
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count_logical": 12,
+  "python_version": "3.13.18",
+  "numpy_version": "2.4.6",
+  "ram_total_gb": 52.96,
+  "cpu_count_physical": 6,
+  "gpu_name": "NVIDIA L4"
+}

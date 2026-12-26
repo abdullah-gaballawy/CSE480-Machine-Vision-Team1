@@ -1,0 +1,44 @@
+{
+  "colour": {
+    "total_sec": 18.496,
+    "ms_per_image": 2.5168,
+    "n_features": 156
+  },
+  "lbp": {
+    "total_sec": 9.068,
+    "ms_per_image": 1.2339,
+    "n_features": 1003
+  },
+  "glcm": {
+    "total_sec": 8.264,
+    "ms_per_image": 1.1246,
+    "n_features": 60
+  },
+  "hog": {
+    "total_sec": 7.559,
+    "ms_per_image": 1.0286,
+    "n_features": 1764
+  },
+  "pooled_hog": {
+    "total_sec": 7.633,
+    "ms_per_image": 1.0386,
+    "n_features": 900
+  },
+  "all_handcrafted": {
+    "total_sec": 51.019,
+    "ms_per_image": 6.9424,
+    "n_features": 3883
+  },
+  "backbone": {
+    "total_sec": null,
+    "ms_per_image": null,
+    "n_features": 768,
+    "source": "Abdullah ViT-B/16"
+  },
+  "bovw": {
+    "total_sec": 49.293,
+    "ms_per_image": 6.7075,
+    "n_features": 100,
+    "chosen_vocab_size": 100
+  }
+}

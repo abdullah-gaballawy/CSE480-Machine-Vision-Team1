@@ -1,0 +1,50 @@
+{
+  "colour": {
+    "total_sec": 10.433,
+    "ms_per_image": 1.4197,
+    "n_features": 156
+  },
+  "lbp": {
+    "total_sec": 8.58,
+    "ms_per_image": 1.1675,
+    "n_features": 1003
+  },
+  "glcm": {
+    "total_sec": 8.058,
+    "ms_per_image": 1.0964,
+    "n_features": 60
+  },
+  "hog": {
+    "total_sec": 9.664,
+    "ms_per_image": 1.315,
+    "n_features": 1764
+  },
+  "pooled_hog": {
+    "total_sec": 9.302,
+    "ms_per_image": 1.2658,
+    "n_features": 900
+  },
+  "all_handcrafted": {
+    "total_sec": 46.037,
+    "ms_per_image": 6.2644,
+    "n_features": 3883
+  },
+  "backbone": {
+    "total_sec": null,
+    "ms_per_image": null,
+    "n_features": 768,
+    "source": "Abdullah ViT_Features_With_IDs.zip"
+  },
+  "bovw": {
+    "total_sec": 38.672,
+    "ms_per_image": 5.2623,
+    "n_features": 100,
+    "chosen_vocab_size": 100
+  },
+  "all": {
+    "total_sec": null,
+    "ms_per_image": null,
+    "n_features": 4751,
+    "note": "Sum of all_handcrafted + Abdullah backbone + bovw"
+  }
+}

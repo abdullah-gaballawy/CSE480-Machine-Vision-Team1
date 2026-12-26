@@ -66,4 +66,4 @@ Oxford-IIIT Pet: Parkhi, Vedaldi, Zisserman and Jawahar, Cats and Dogs, CVPR 201
 - m1-final: MS1 code, split/cache, results, demo and PDF.
 - m2-final: integrated final M1 + M2 release, both PDFs and synchronized classifier evidence.
 
-Student IDs are included as provided by Team 1. Prefer a private repository unless course rules specify public visibility.
+

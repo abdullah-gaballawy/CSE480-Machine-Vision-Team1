@@ -21,9 +21,12 @@ Course reference: Project Description, Fall 2026, pages 1–5.
 | Matched TEST mask IoU | paired_comparison/test_iou.csv, packed Mask R-CNN union masks, examples; 3,669 IDs/means verified; renamed SegFormer comparison checkpoint identity not independently byte-bound to native export |
 | Network architectures | all six diagrams, parameter counts/input/output/freeze status in PDFs; Mask R-CNN parameter count is derived, not measured from a loaded checkpoint |
 | Accuracy versus cost | 120 classifier configurations in all_configuration_accuracy_cost.csv, 84 new MS1 CPU VAL timings, 36 MS2 train+VAL times; measured scopes separated; no TEST or latency invented for unselected MS2 runs |
-| Repository and reports | required src/, tests/, features/, results/, notebooks/, report/; two final PDF reports with required sections; two actual annotated milestone tags |
+| Repository and reports | required src/, tests/, features/, results/, notebooks/, report/; both polished PDF reports on main (44 and 49 pages); original milestone experiment snapshots retained by annotated tags |
+| Per-breed error analysis | results/m1/tables/class_top_errors.csv and class_worst_recall.csv; equivalent results/m2/tables files; full-size ViT and mRMR-100 confusion matrices |
+| Supplemental semantic figures | results/m2/figures/segformer_native_predictions.png and segformer_train_trimap.png; stored native TEST predictions, original photos and merged binary truth; original three-class TEST trimaps are not part of the retained export |
+| Cross-milestone analysis | results/m2/tables/cross_milestone_accuracy.csv and figures/cross_milestone_accuracy.png, derived from the saved TEST confusion matrices |
 | Short demo | notebooks/00_Demonstration_M1_Table_1_4.ipynb reruns three actual mRMR rows on CPU |
 | External weights | models/README.md; four shared checkpoint SHA-256 values; some >100 MiB, preserved in original evidence archive; Mask R-CNN best.pt should be retained from team Drive |
 
 ## Release rules
-Do not use superseded shared classifier metrics / old Trial 15 from historical packages. The synchronized run, Trial 30 and final tables are canonical. Original personal notes remain historical. Assignment labels reflect the final role allocation rather than authorship of every replay. CPU tests pass; optional descriptor tests require OpenCV. Local GPU source ports were syntax-checked, not retrained.
+The synchronized classification run, validation-selected trial 30 and final tables are the canonical results. Historical notebook outputs are retained for provenance. Contributions reflect the final responsibility allocation. Local CPU checks verify the stored evidence; the descriptor tests require OpenCV. GPU source ports were syntax-checked and the executed notebooks retain training evidence.

@@ -1,0 +1,7 @@
+-r requirements.txt
+torch
+torchvision
+transformers>=4.45,<5
+pycocotools
+tqdm
+safetensors

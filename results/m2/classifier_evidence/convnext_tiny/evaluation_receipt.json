@@ -1,0 +1,28 @@
+{
+  "checkpoint_sha256": "ede30b9614e7c87d4735ee0a0c57ec7d44b1ea988acb59675a3b3a2a7b392471",
+  "selection_sha": "82d37d4f8d0b3638cd01ca87245f89619be85b5dd24747c32676ad6022836252",
+  "val_predictions_sha256": "6c700a3b85679b5a3899c5cdf1a50069f3509a3fbc45b09039d12f215a06b538",
+  "test_predictions_sha256": "24aa51a502a684b75581ae4cf417e577411b4de17e4524f669da9ce1987d3509",
+  "result": {
+    "selection": "convnext_tiny",
+    "model": "convnext_tiny",
+    "trial_id": "baseline_convnext_tiny_01",
+    "best_epoch": 9,
+    "val_accuracy": 0.9633152173913043,
+    "val_macro_f1": 0.963396961418769,
+    "test_accuracy": 0.9351321886072499,
+    "test_macro_f1": 0.9336198917753272,
+    "train_val_time_sec": 294.05924894,
+    "epochs_run": 13,
+    "total_params": 27848581,
+    "trainable_params": 27605797,
+    "frozen_params": 242784,
+    "model_state_mib": 106.23390579223633,
+    "checkpoint_size_bytes": 111464239,
+    "forward_batch_size": 16,
+    "forward_batch_ms": 26.50938720703125,
+    "inference_ms_per_image": 1.656836700439453,
+    "single_image_forward_ms": 7.42811767578125,
+    "inference_scope": "GPU forward only, inputs on device, AMP FP16, VAL warm-up"
+  }
+}

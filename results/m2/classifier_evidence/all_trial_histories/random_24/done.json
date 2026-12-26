@@ -1,0 +1,32 @@
+{
+  "trial_id": "random_24",
+  "model": "convnext_tiny",
+  "hp": {
+    "image_size": 224,
+    "augmentation_strength": "light",
+    "label_smoothing": 0.13,
+    "learning_rate": 1.7974044474007696e-05,
+    "weight_decay": 0.003334763446358979,
+    "batch_size": 32,
+    "dropout": 0.154,
+    "frozen_stages": 2,
+    "max_epochs": 12,
+    "patience": 3,
+    "min_delta": 0.0001,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "protocol_sha": "2c274550fe8dbc5a3f710a17c2a6029e818beac371324257bfbeddcdb2ae37fb",
+  "checkpoint": "best_epoch_10.pt",
+  "best_epoch": 10,
+  "val_accuracy": 0.9510869565217391,
+  "val_macro_f1": 0.9512983365149548,
+  "total_params": 27848581,
+  "trainable_params": 26613541,
+  "frozen_params": 1235040,
+  "model_state_mib": 106.23390579223633,
+  "epochs_run": 12,
+  "train_val_time_sec": 191.7603101350005,
+  "checkpoint_sha256": "dfb1272a636b50cb4678d82e10c79d550a868d6c6cb563b952d73b4af9e719b0",
+  "checkpoint_size_bytes": 111464175
+}

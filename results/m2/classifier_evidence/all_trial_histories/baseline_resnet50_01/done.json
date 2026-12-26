@@ -1,0 +1,32 @@
+{
+  "trial_id": "baseline_resnet50_01",
+  "model": "resnet50",
+  "hp": {
+    "image_size": 224,
+    "augmentation_strength": "medium",
+    "label_smoothing": 0.1,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "dropout": 0.2,
+    "frozen_stages": 1,
+    "max_epochs": 15,
+    "patience": 4,
+    "min_delta": 0.0001,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "protocol_sha": "2c274550fe8dbc5a3f710a17c2a6029e818beac371324257bfbeddcdb2ae37fb",
+  "checkpoint": "best_epoch_07.pt",
+  "best_epoch": 7,
+  "val_accuracy": 0.9524456521739131,
+  "val_macro_f1": 0.9533020842255069,
+  "total_params": 23583845,
+  "trainable_params": 23358501,
+  "frozen_params": 225344,
+  "model_state_mib": 90.16827011108398,
+  "epochs_run": 11,
+  "train_val_time_sec": 250.22538153700003,
+  "checkpoint_sha256": "b657ba42dcebae311768a5b55e24049fd53d19d28f8740c063d3118348ebbfe4",
+  "checkpoint_size_bytes": 94657781
+}

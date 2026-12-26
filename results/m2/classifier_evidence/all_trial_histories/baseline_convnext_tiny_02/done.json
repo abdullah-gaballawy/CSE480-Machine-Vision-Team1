@@ -1,0 +1,32 @@
+{
+  "trial_id": "baseline_convnext_tiny_02",
+  "model": "convnext_tiny",
+  "hp": {
+    "image_size": 224,
+    "augmentation_strength": "medium",
+    "label_smoothing": 0.1,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "dropout": 0.2,
+    "frozen_stages": 1,
+    "max_epochs": 15,
+    "patience": 4,
+    "min_delta": 0.0001,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "protocol_sha": "2c274550fe8dbc5a3f710a17c2a6029e818beac371324257bfbeddcdb2ae37fb",
+  "checkpoint": "best_epoch_09.pt",
+  "best_epoch": 9,
+  "val_accuracy": 0.9510869565217391,
+  "val_macro_f1": 0.9512483901087481,
+  "total_params": 27848581,
+  "trainable_params": 27605797,
+  "frozen_params": 242784,
+  "model_state_mib": 106.23390579223633,
+  "epochs_run": 13,
+  "train_val_time_sec": 287.1649467619998,
+  "checkpoint_sha256": "4641d62add17024c02816bf5f0a98752b12f1de49626fa969d7e06b7f19f1fa9",
+  "checkpoint_size_bytes": 111464239
+}

@@ -1,0 +1,32 @@
+{
+  "trial_id": "baseline_swin_t_02",
+  "model": "swin_t",
+  "hp": {
+    "image_size": 224,
+    "augmentation_strength": "medium",
+    "label_smoothing": 0.1,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "dropout": 0.2,
+    "frozen_stages": 1,
+    "max_epochs": 15,
+    "patience": 4,
+    "min_delta": 0.0001,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "protocol_sha": "2c274550fe8dbc5a3f710a17c2a6029e818beac371324257bfbeddcdb2ae37fb",
+  "checkpoint": "best_epoch_12.pt",
+  "best_epoch": 12,
+  "val_accuracy": 0.9429347826086957,
+  "val_macro_f1": 0.943391017594797,
+  "total_params": 27547807,
+  "trainable_params": 27318217,
+  "frozen_params": 229590,
+  "model_state_mib": 105.30636215209961,
+  "epochs_run": 15,
+  "train_val_time_sec": 336.9776227829998,
+  "checkpoint_sha256": "2b5a87c3db8ccda594aafc0e9516558d22d13cddca3cc8fb87e07a88fe628d72",
+  "checkpoint_size_bytes": 110490884
+}

@@ -1,0 +1,10 @@
+{
+  "source_archive": "CSE480_Youssef_MS2_Final_Evidence.zip",
+  "files": {
+    "convnext_tiny/checkpoint.pt": "ede30b9614e7c87d4735ee0a0c57ec7d44b1ea988acb59675a3b3a2a7b392471",
+    "resnet50/checkpoint.pt": "b657ba42dcebae311768a5b55e24049fd53d19d28f8740c063d3118348ebbfe4",
+    "swin_t/checkpoint.pt": "2b5a87c3db8ccda594aafc0e9516558d22d13cddca3cc8fb87e07a88fe628d72",
+    "tuned/checkpoint.pt": "0d81cf6b6c35481d143a6a3bc581c5d8aaa4cf88369c0045c32e9f64599e676b"
+  },
+  "note": "Four verified checkpoints remain in original evidence ZIP; intentionally excluded from Git due to GitHub 100 MiB limit. Extract them under models/classifiers/<selection>/checkpoint.pt if needed. SHA-256 below."
+}

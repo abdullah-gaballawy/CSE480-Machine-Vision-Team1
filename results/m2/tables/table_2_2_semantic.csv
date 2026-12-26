@@ -1,0 +1,3 @@
+model,split,selected_lr,best_epoch,epochs_run,mIoU,pet_IoU,background_IoU,border_IoU,pixel_accuracy,loss,inference_ms_per_image,inference_batch,train_seconds,hardware,timing_scope
+SegFormer-B0,VAL,0.0001,25,30,0.8062464333751551,0.8923733009917996,0.9459080316166437,0.580457967517022,0.9372699364371921,0.172210529608571,3.744600858696671,16,1196.850319622999,Tesla T4,FP32 model forward + bilinear upsample; training loop only
+SegFormer-B0,TEST,0.0001,25,30,0.8103106282416984,0.8863764693654879,0.9418067756491134,0.6027486397104939,0.9352146501143449,0.1865533913926618,3.912659674297179,16,1196.850319622999,Tesla T4,FP32 model forward + bilinear upsample; training loop only

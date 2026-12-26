@@ -1,0 +1,20 @@
+{
+  "trial_id": "random_28",
+  "model": "convnext_tiny",
+  "hp": {
+    "image_size": 224,
+    "augmentation_strength": "strong",
+    "label_smoothing": 0.099,
+    "learning_rate": 1.842842629900506e-05,
+    "weight_decay": 0.012899193760573606,
+    "batch_size": 32,
+    "dropout": 0.274,
+    "frozen_stages": 3,
+    "max_epochs": 12,
+    "patience": 3,
+    "min_delta": 0.0001,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "protocol_sha": "2c274550fe8dbc5a3f710a17c2a6029e818beac371324257bfbeddcdb2ae37fb"
+}

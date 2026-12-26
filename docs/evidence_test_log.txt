@@ -1,0 +1,11 @@
+test_preprocessing (test_descriptors.DescriptorTests.test_preprocessing) ... skipped 'Install opencv-python-headless for extraction tests'
+test_shapes_finite_deterministic (test_descriptors.DescriptorTests.test_shapes_finite_deterministic) ... skipped 'Install opencv-python-headless for extraction tests'
+test_knn (test_evidence.Evidence.test_knn) ... ok
+test_mrmr_demo (test_evidence.Evidence.test_mrmr_demo) ... ok
+test_ms2 (test_evidence.Evidence.test_ms2) ... ok
+test_splits_features (test_evidence.Evidence.test_splits_features) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.529s
+
+OK (skipped=2)

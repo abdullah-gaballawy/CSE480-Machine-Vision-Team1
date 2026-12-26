@@ -1,0 +1,12 @@
+{
+  "checkpoint_sha256": "b657ba42dcebae311768a5b55e24049fd53d19d28f8740c063d3118348ebbfe4",
+  "selection_sha": "82d37d4f8d0b3638cd01ca87245f89619be85b5dd24747c32676ad6022836252",
+  "val_predictions_sha256": "3d319cb76a8945cf56897986a3d49e6b25f78b5ad63e315fff15778d6ffbac8f",
+  "cost": {
+    "forward_batch_size": 16,
+    "forward_batch_ms": 23.5782666015625,
+    "inference_ms_per_image": 1.4736416625976563,
+    "single_image_forward_ms": 8.011920776367187,
+    "inference_scope": "GPU forward only, inputs on device, AMP FP16, VAL warm-up"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "assignment": "Project Description_Fall 26 (3)(2).pdf, pp. 1-5 (course-supplied)",
+  "raw_features": {
+    "file": "Youssef_M1_All_Raw_Features_NPY.zip",
+    "sha256": "b4db3dce776fe462858bf9320c8309a85625f5b729bfe0aed58318f73c8fe2c9"
+  },
+  "ms2_classifiers": {
+    "file": "CSE480_Youssef_MS2_Final_Evidence.zip",
+    "sha256": "cb4f550a7585d47e4b3be20ce4fb586a9367151e34f3f63f1715ed276ca2ff9c"
+  },
+  "segformer": {
+    "file": "SegFormer_Team_Handover.zip",
+    "sha256": "3bd8b02b7322655dcbb450d0d0debf3a7297e3f36b8af906ea16574a22a6e9c1"
+  },
+  "mask_rcnn": {
+    "notebook": "milestone2_maskrcnn_head_only.ipynb",
+    "sha256": "0a3b0af7c1de58f9f9bc0488f54af67f940d073886e53e6116f96002b7fc70b7"
+  },
+  "paired_comparison": {
+    "notebook": "semantic_vs_maskrcnn_(1).ipynb",
+    "sha256": "c0467791a95d52fd0d997f42221529181ce2b77c538c8696a91b6f322621d329"
+  },
+  "roles": "Updated Team Roles and Tasks (22 Dec); amended by Abdullah 26 Dec: preprocessing assigned to Abdelrhman, Team 1, IDs supplied."
+}

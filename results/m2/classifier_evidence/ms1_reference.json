@@ -1,0 +1,12 @@
+{
+  "model": "MS1 ViT-B/16 + 9-NN cosine",
+  "test_accuracy": 0.8969746524938675,
+  "val_accuracy": 0.9103260869565217,
+  "val_macro_f1": 0.9086870505103792,
+  "test_macro_f1": 0.8947441696605178,
+  "cached_knn_ms_per_image": 0.07822251512674978,
+  "feature_extraction_ms_per_image": 11.323349429037965,
+  "mixed_hardware_arithmetic_ms": 11.401571944164715,
+  "knn_index_mib": 34.543128967285156,
+  "latency_note": "Historical MS1: cached KNN lookup on L4; ViT feature extraction on T4; not directly comparable to new MS2 GPU-only forward."
+}

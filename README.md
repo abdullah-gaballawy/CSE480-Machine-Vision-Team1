@@ -4,6 +4,15 @@
 
 Final integrated release for Milestone 1 (feature engineering and nearest-neighbour classification) and Milestone 2 (advanced classification, semantic and instance segmentation).
 
+## Final reports
+
+| Milestone | Report | Scope |
+|---|---|---|
+| 1 | [The Art of Seeing — Milestone 1 PDF](report/CSE480_Team1_Milestone1_Final_Report.pdf) | 44 pages; feature extraction, mRMR, nearest-neighbour classification and error analysis |
+| 2 | [The Art of Understanding — Milestone 2 PDF](report/CSE480_Team1_Milestone2_Final_Report.pdf) | 49 pages; classification, semantic and instance segmentation, tuning and cross-milestone comparison |
+
+Both reports contain the required tables, figures, academic references, individual contributions and requirement cross-reference. The original experiment snapshots are retained by the milestone tags; the polished submission reports are on `main`.
+
 ## Results
 
 | Model | VAL accuracy | TEST accuracy | TEST macro-F1 |
@@ -58,12 +67,13 @@ Original executed GPU notebooks retain the actual evidence; local ports are synt
 
 ## Evidence and limitations
 
-Final classification replaces contradictory earlier shared tables and Trial 15. Only the new locked Trial 30 and synchronized baselines are canonical. See docs/REQUIREMENTS.md. Different timing boundaries/hardware are labeled; no invented TEST scores/costs for unselected configurations. Original Mask R-CNN AP is recorded executed evidence; raw COCO detections/selected full checkpoint were not locally available for independent AP rerun. The paired comparison uses a renamed SegFormer checkpoint whose identity is not byte-confirmed against native export. Historical completion notes remain for provenance.
+Classification uses the synchronized protocol and VAL-selected trial 30. The reports distinguish timing scopes and hardware. Mask R-CNN AP values come from the recorded COCO evaluation; independent AP recalculation requires retained raw detections and the selected instance checkpoint, which are unavailable in this repository. The paired semantic checkpoint could not be independently matched by hash to the native SegFormer export. The native 256×256 three-class predictions are retained; original three-class TEST trimaps are not included in the export. See [requirements and evidence](docs/REQUIREMENTS.md) for details.
 
 Oxford-IIIT Pet: Parkhi, Vedaldi, Zisserman and Jawahar, Cats and Dogs, CVPR 2012. https://www.robots.ox.ac.uk/~vgg/data/pets/. Preserve CC BY-SA 4.0 attribution and applicable licensing for dataset images and derived plots; original image copyrights remain with their respective owners. Full raw images not committed.
 
 ## Git tags
 - m1-final: MS1 code, split/cache, results, demo and PDF.
-- m2-final: integrated final M1 + M2 release, both PDFs and synchronized classifier evidence.
+- m2-final: integrated M1 + M2 experiment snapshot and synchronized classifier evidence.
+- main: current final submission, including the polished PDFs and supplemental analysis; the two milestone tags remain unchanged.
 
 

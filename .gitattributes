@@ -1,0 +1,10 @@
+# Preserve binary report and experiment artifacts byte for byte.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.npy binary
+*.npz binary
+*.pt binary
+*.pth binary
+*.safetensors binary

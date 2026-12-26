@@ -1,0 +1,13 @@
+model,breed,correct,support,recall,source
+MS2 ResNet-50,Staffordshire Bull Terrier,55,89,0.6179775280898876,results/m2/classifier_evidence/resnet50/test_confusion_matrix.npy
+MS2 ResNet-50,American Pit Bull Terrier,62,100,0.62,results/m2/classifier_evidence/resnet50/test_confusion_matrix.npy
+MS2 ResNet-50,Maine Coon,72,100,0.72,results/m2/classifier_evidence/resnet50/test_confusion_matrix.npy
+MS2 Swin-Tiny,American Pit Bull Terrier,49,100,0.49,results/m2/classifier_evidence/swin_t/test_confusion_matrix.npy
+MS2 Swin-Tiny,Staffordshire Bull Terrier,65,89,0.7303370786516854,results/m2/classifier_evidence/swin_t/test_confusion_matrix.npy
+MS2 Swin-Tiny,Ragdoll,74,100,0.74,results/m2/classifier_evidence/swin_t/test_confusion_matrix.npy
+MS2 ConvNeXt-Tiny,American Pit Bull Terrier,59,100,0.59,results/m2/classifier_evidence/convnext_tiny/test_confusion_matrix.npy
+MS2 ConvNeXt-Tiny,Staffordshire Bull Terrier,56,89,0.6292134831460674,results/m2/classifier_evidence/convnext_tiny/test_confusion_matrix.npy
+MS2 ConvNeXt-Tiny,Ragdoll,79,100,0.79,results/m2/classifier_evidence/convnext_tiny/test_confusion_matrix.npy
+MS2 Tuned ConvNeXt-Tiny,American Pit Bull Terrier,64,100,0.64,results/m2/classifier_evidence/tuned/test_confusion_matrix.npy
+MS2 Tuned ConvNeXt-Tiny,Staffordshire Bull Terrier,64,89,0.7191011235955056,results/m2/classifier_evidence/tuned/test_confusion_matrix.npy
+MS2 Tuned ConvNeXt-Tiny,Ragdoll,79,100,0.79,results/m2/classifier_evidence/tuned/test_confusion_matrix.npy

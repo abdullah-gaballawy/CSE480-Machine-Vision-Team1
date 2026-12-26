@@ -1,0 +1,13 @@
+model,true,predicted,n,support,source
+MS2 ResNet-50,Egyptian Mau,Bengal,22,97,results/m2/classifier_evidence/resnet50/test_confusion_matrix.npy
+MS2 ResNet-50,American Pit Bull Terrier,Staffordshire Bull Terrier,19,100,results/m2/classifier_evidence/resnet50/test_confusion_matrix.npy
+MS2 ResNet-50,American Pit Bull Terrier,American Bulldog,15,100,results/m2/classifier_evidence/resnet50/test_confusion_matrix.npy
+MS2 Swin-Tiny,American Pit Bull Terrier,Staffordshire Bull Terrier,31,100,results/m2/classifier_evidence/swin_t/test_confusion_matrix.npy
+MS2 Swin-Tiny,Ragdoll,Birman,19,100,results/m2/classifier_evidence/swin_t/test_confusion_matrix.npy
+MS2 Swin-Tiny,American Pit Bull Terrier,American Bulldog,14,100,results/m2/classifier_evidence/swin_t/test_confusion_matrix.npy
+MS2 ConvNeXt-Tiny,American Pit Bull Terrier,Staffordshire Bull Terrier,19,100,results/m2/classifier_evidence/convnext_tiny/test_confusion_matrix.npy
+MS2 ConvNeXt-Tiny,Ragdoll,Birman,17,100,results/m2/classifier_evidence/convnext_tiny/test_confusion_matrix.npy
+MS2 ConvNeXt-Tiny,Staffordshire Bull Terrier,American Pit Bull Terrier,16,89,results/m2/classifier_evidence/convnext_tiny/test_confusion_matrix.npy
+MS2 Tuned ConvNeXt-Tiny,Ragdoll,Birman,16,100,results/m2/classifier_evidence/tuned/test_confusion_matrix.npy
+MS2 Tuned ConvNeXt-Tiny,American Pit Bull Terrier,American Bulldog,15,100,results/m2/classifier_evidence/tuned/test_confusion_matrix.npy
+MS2 Tuned ConvNeXt-Tiny,American Pit Bull Terrier,Staffordshire Bull Terrier,15,100,results/m2/classifier_evidence/tuned/test_confusion_matrix.npy

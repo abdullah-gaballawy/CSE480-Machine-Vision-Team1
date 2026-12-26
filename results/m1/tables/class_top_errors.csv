@@ -1,0 +1,10 @@
+model,true,predicted,n,support,source
+ViT + 9-NN,Bengal,Egyptian Mau,25,100,results/m1/confusion_matrices/cm_backbone_knn_replay.npy
+ViT + 9-NN,Ragdoll,Birman,22,100,results/m1/confusion_matrices/cm_backbone_knn_replay.npy
+ViT + 9-NN,Birman,Siamese,20,100,results/m1/confusion_matrices/cm_backbone_knn_replay.npy
+ALL + 15-NN,American Pit Bull Terrier,Staffordshire Bull Terrier,38,100,results/m1/confusion_matrices/cm_all_knn_replay.npy
+ALL + 15-NN,Ragdoll,Birman,32,100,results/m1/confusion_matrices/cm_all_knn_replay.npy
+ALL + 15-NN,Bengal,Egyptian Mau,31,100,results/m1/confusion_matrices/cm_all_knn_replay.npy
+mRMR-100 + 15-NN,Bengal,Egyptian Mau,33,100,results/m1/confusion_matrices/cm_mrmr_k100_replay.npy
+mRMR-100 + 15-NN,Ragdoll,Birman,33,100,results/m1/confusion_matrices/cm_mrmr_k100_replay.npy
+mRMR-100 + 15-NN,Abyssinian,Egyptian Mau,28,98,results/m1/confusion_matrices/cm_mrmr_k100_replay.npy

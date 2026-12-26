@@ -1,0 +1,10 @@
+model,breed,correct,support,recall,source
+ViT + 9-NN,British Shorthair,55,100,0.55,results/m1/confusion_matrices/cm_backbone_knn_replay.npy
+ViT + 9-NN,Abyssinian,58,98,0.5918367346938775,results/m1/confusion_matrices/cm_backbone_knn_replay.npy
+ViT + 9-NN,Russian Blue,67,100,0.67,results/m1/confusion_matrices/cm_backbone_knn_replay.npy
+ALL + 15-NN,Abyssinian,18,98,0.1836734693877551,results/m1/confusion_matrices/cm_all_knn_replay.npy
+ALL + 15-NN,Bengal,28,100,0.28,results/m1/confusion_matrices/cm_all_knn_replay.npy
+ALL + 15-NN,American Pit Bull Terrier,30,100,0.3,results/m1/confusion_matrices/cm_all_knn_replay.npy
+mRMR-100 + 15-NN,Abyssinian,36,98,0.3673469387755102,results/m1/confusion_matrices/cm_mrmr_k100_replay.npy
+mRMR-100 + 15-NN,Ragdoll,56,100,0.56,results/m1/confusion_matrices/cm_mrmr_k100_replay.npy
+mRMR-100 + 15-NN,Bengal,59,100,0.59,results/m1/confusion_matrices/cm_mrmr_k100_replay.npy
